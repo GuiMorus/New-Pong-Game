@@ -1,6 +1,7 @@
 {
   "FolderOrderSettings":[],
   "ResourceOrderSettings":[
+    {"name":"obg_bola_2","order":8,"path":"objects/obg_bola_2/obg_bola_2.yy",},
     {"name":"obj_bola","order":2,"path":"objects/obj_bola/obj_bola.yy",},
     {"name":"obj_botao","order":6,"path":"objects/obj_botao/obj_botao.yy",},
     {"name":"obj_botao2","order":7,"path":"objects/obj_botao2/obj_botao2.yy",},

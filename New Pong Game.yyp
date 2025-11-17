@@ -34,6 +34,7 @@
   },
   "name":"New Pong Game",
   "resources":[
+    {"id":{"name":"obg_bola_2","path":"objects/obg_bola_2/obg_bola_2.yy",},},
     {"id":{"name":"obj_bola","path":"objects/obj_bola/obj_bola.yy",},},
     {"id":{"name":"obj_botao","path":"objects/obj_botao/obj_botao.yy",},},
     {"id":{"name":"obj_botao2","path":"objects/obj_botao2/obj_botao2.yy",},},
